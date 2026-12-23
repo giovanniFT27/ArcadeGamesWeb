@@ -77,8 +77,8 @@ window.SITE_CONFIG = {
       status: "live",
       featured: false,
       image: "assets/game-qixart.jpg",
-      // Replace with exact Google Play details?id=... URL from Play Console:
-      playStoreUrl: "https://play.google.com/store/search?q=QixArt+LittleRoom&c=apps",
+      packageId: "com.LittleRoom.QixPicture",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.LittleRoom.QixPicture",
       appStoreUrl: "",
       badge: {
         es: "Arcade & Arte",
@@ -101,8 +101,8 @@ window.SITE_CONFIG = {
       status: "live",
       featured: false,
       image: "assets/game-cherry-gals.jpg",
-      // Replace with exact Google Play details?id=... URL from Play Console:
-      playStoreUrl: "https://play.google.com/store/search?q=Cherry+Gals+Qix+Arcade+Retro+LittleRoom&c=apps",
+      packageId: "com.VaganiStudio.CherryGals",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.VaganiStudio.CherryGals",
       appStoreUrl: "",
       badge: {
         es: "Arcade Retro",
@@ -125,8 +125,8 @@ window.SITE_CONFIG = {
       status: "live",
       featured: false,
       image: "assets/game-find-out-mansion.jpg",
-      // Replace with exact Google Play details?id=... URL from Play Console:
-      playStoreUrl: "https://play.google.com/store/search?q=Find+Out+Mansion+LittleRoom&c=apps",
+      packageId: "com.LittleRoom.FindOut",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.LittleRoom.FindOut",
       appStoreUrl: "",
       badge: {
         es: "Puzzle 3D · Escape",
