@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LittleRoom — Indie Arcade Games | Arcade Sports Club</title>
+  <meta name="description" content="Portafolio oficial de LittleRoom: videojuegos móviles arcade estilo anime para Google Play Store y Apple App Store. Descubre Arcade Sports Club, QixArt, Cherry Gals y Find Out Mansion.">
+  <meta name="theme-color" content="#060812">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LittleRoom — Indie Arcade Games">
+  <meta property="og:description" content="Arcade Sports Club (Tennis 1v1, Soccer 5v5, Basketball 3v3), QixArt, Cherry Gals: Qix Arcade Retro y Find Out Mansion.">
+  <meta property="og:image" content="assets/hero-arcade-sports.jpg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./" aria-label="LittleRoom Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg>
+        </span>
+        <span class="brand-text">
+          <span data-config-studio>LittleRoom</span>
+          <span class="brand-sub">Arcade Studio</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Principal">
+        <a class="active" href="./" data-i18n="nav.home">Inicio</a>
+        <a href="#arcade-sports-club" data-i18n="nav.featured">Arcade Sports Club</a>
+        <a href="#games" data-i18n="nav.games">Juegos</a>
+        <a href="support" data-i18n="nav.support">Soporte</a>
+        <a href="politica-de-privacidad" data-i18n="nav.privacy">Privacidad</a>
+        <a href="terminos-y-condiciones" data-i18n="nav.terms">Términos</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn active" data-set-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menú móvil">
+    <a class="active" href="./" data-i18n="nav.home">Inicio</a>
+    <a href="#arcade-sports-club" data-i18n="nav.featured">Arcade Sports Club</a>
+    <a href="#games" data-i18n="nav.games">Juegos</a>
+    <a href="support" data-i18n="nav.support">Soporte</a>
+    <a href="politica-de-privacidad" data-i18n="nav.privacy">Privacidad</a>
+    <a href="terminos-y-condiciones" data-i18n="nav.terms">Términos</a>
+  </nav>
+
+  <main id="main">
+    <!-- Hero Showcase -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-frame">
+          <img class="hero-bg" src="assets/hero-arcade-sports.jpg" alt="Arcade Sports Club key art con tenis, fútbol y baloncesto estilo anime" width="1280" height="720" fetchpriority="high">
+          <div class="hero-scrim" aria-hidden="true"></div>
+
+          <div class="hero-content">
+            <div class="hero-eyebrow">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.eyebrow">Estudio Indie · Google Play &amp; App Store</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span data-i18n="hero.titleLine1">Juegos Arcade</span><br>
+              <span class="accent-grad" data-i18n="hero.titleLine2">con Alma Anime</span>
+            </h1>
+
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              Creamos videojuegos móviles rápidos, vibrantes y coleccionables para Android e iOS. Descubre nuestro lanzamiento estrella: acción deportiva 3D 3 en 1.
+            </p>
+
+            <div class="hero-game-strip">
+              <img class="hero-game-icon" src="assets/arcade-sports-club-icon.png" alt="Icono de Arcade Sports Club" width="54" height="54">
+              <div class="hero-game-meta">
+                <strong>Arcade Sports Club</strong>
+                <span>com.Arcade.SportsGames</span>
+              </div>
+            </div>
+
+            <div class="hero-cta-row">
+              <a class="btn btn-primary" href="#arcade-sports-club" data-i18n="hero.ctaExplore">Ver deportes del juego</a>
+              <a class="btn btn-secondary" href="#games" data-i18n="hero.ctaCatalog">Explorar catálogo</a>
+            </div>
+
+            <div class="store-row" id="hero-store-buttons">
+              <span class="store-badge is-soon" aria-disabled="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.99 1.99 0 0 1-.61-1.43V3.244c0-.55.226-1.064.609-1.43zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
+                <span class="store-meta">
+                  <span class="store-label" data-i18n="hero.storeSoonLabel">Próximamente en</span>
+                  <span class="store-name">Google Play</span>
+                </span>
+              </span>
+              <span class="store-badge is-soon" aria-disabled="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.87-1.01 2.97 1.07.08 2.16-.54 2.83-1.34z"/></svg>
+                <span class="store-meta">
+                  <span class="store-label" data-i18n="hero.storeSoonLabel">Próximamente en</span>
+                  <span class="store-name">App Store</span>
+                </span>
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-stats" aria-label="Características principales">
+            <div class="hero-pill-card">
+              <div class="hero-pill-icon cyan" aria-hidden="true">🏆</div>
+              <div>
+                <strong data-i18n="hero.pill1Title">3 Deportes en 1</strong>
+                <span data-i18n="hero.pill1Sub">Tennis 1v1 · Soccer 5v5 · Basket 3v3</span>
+              </div>
+            </div>
+            <div class="hero-pill-card">
+              <div class="hero-pill-icon gold" aria-hidden="true">✨</div>
+              <div>
+                <strong data-i18n="hero.pill2Title">Personalización 3D</strong>
+                <span data-i18n="hero.pill2Sub">Peinados, trajes y tienda de monedas</span>
+              </div>
+            </div>
+            <div class="hero-pill-card">
+              <div class="hero-pill-icon orange" aria-hidden="true">🛡️</div>
+              <div>
+                <strong data-i18n="hero.pill3Title">Anuncios Justos</strong>
+                <span data-i18n="hero.pill3Sub">Banners discretos + opción Sin Anuncios</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Game: Arcade Sports Club -->
+    <section class="section" id="arcade-sports-club">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-kicker" data-i18n="featured.kicker">Lanzamiento principal</span>
+            <h2 class="section-title" data-i18n="featured.title">Arcade Sports Club</h2>
+            <p class="section-desc" data-i18n="featured.desc">
+              Tres arenas arcade llenas de velocidad, efectos anime, personalización de avatares 3D y tablas de clasificación globales impulsadas por Unity Gaming Services.
+            </p>
+          </div>
+          <span class="mono-chip">com.Arcade.SportsGames</span>
+        </div>
+
+        <div class="sports-grid" data-reveal>
+          <article class="sport-card tennis">
+            <div class="sport-badge-row">
+              <div class="sport-icon-wrap" aria-hidden="true">🎾</div>
+              <span class="mode-tag">1v1</span>
+            </div>
+            <h3 data-i18n="featured.tennisTitle">Smash Stars Tennis</h3>
+            <p data-i18n="featured.tennisDesc">
+              Duelos 1v1 explosivos con remates cargados, física ágil y partidos rápidos perfectos para partidas móviles.
+            </p>
+          </article>
+
+          <article class="sport-card soccer">
+            <div class="sport-badge-row">
+              <div class="sport-icon-wrap" aria-hidden="true">⚽</div>
+              <span class="mode-tag">5v5</span>
+            </div>
+            <h3 data-i18n="featured.soccerTitle">Kick Stars Soccer</h3>
+            <p data-i18n="featured.soccerDesc">
+              Fútbol arcade 5v5 de ritmo frenético con pases dinámicos, tiros especiales y trabajo en equipo en canchas vibrantes.
+            </p>
+          </article>
+
+          <article class="sport-card basketball">
+            <div class="sport-badge-row">
+              <div class="sport-icon-wrap" aria-hidden="true">🏀</div>
+              <span class="mode-tag">3v3</span>
+            </div>
+            <h3 data-i18n="featured.basketTitle">Dunk Stars Basketball</h3>
+            <p data-i18n="featured.basketDesc">
+              Acción 3v3 callejera y espectacular con clavadas energéticas, bloqueos y combos de puntos en cada posesión.
+            </p>
+          </article>
+        </div>
+
+        <div class="feature-duo" data-reveal>
+          <div class="feature-panel">
+            <div class="feature-panel-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="featured.customTitle">Personalización 3D de Personajes</h3>
+              <p data-i18n="featured.customDesc">
+                Combina peinados, atuendos deportivos y estilos especiales para destacar en los tres deportes. Tu progreso se guarda de forma local y en la nube.
+              </p>
+            </div>
+          </div>
+
+          <div class="feature-panel">
+            <div class="feature-panel-icon gold" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5a2.5 2.5 0 0 0-5 0c0 2.5 5 1.5 5 4.5a2.5 2.5 0 0 1-5 0M12 6v12"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="featured.shopTitle">Tienda de Monedas &amp; Versión Sin Anuncios</h3>
+              <p data-i18n="featured.shopDesc">
+                Adquiere paquetes opcionales de monedas (coins_100, coins_500, coins_1500) o elimina los banners para siempre con remove_ads. Pagos 100% seguros por Google Play y App Store.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scalable Games Catalog -->
+    <section class="section" id="games">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-kicker pink" data-i18n="catalog.kicker">Portafolio</span>
+            <h2 class="section-title" data-i18n="catalog.title">Nuestros Juegos</h2>
+            <p class="section-desc" data-i18n="catalog.desc">
+              Desde deportes 3D hasta clásicos arcade estilo Qix y aventuras de escape en mansiones laberínticas. Catálogo preparado para futuros lanzamientos.
+            </p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filtrar juegos por categoría">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="filter.all">Todos</button>
+            <button type="button" class="filter-btn" data-filter="sports" aria-pressed="false" data-i18n="filter.sports">Deportes</button>
+            <button type="button" class="filter-btn" data-filter="retro" aria-pressed="false" data-i18n="filter.retro">Arcade Retro</button>
+            <button type="button" class="filter-btn" data-filter="puzzle" aria-pressed="false" data-i18n="filter.puzzle">Puzzle 3D</button>
+          </div>
+        </div>
+
+        <!-- Static fallback catalog hydrated by assets/app.js from assets/site-config.js -->
+        <div class="games-grid" id="games-grid" data-reveal>
+          <article class="game-card" data-accent="cyan" data-category="sports">
+            <div class="game-media">
+              <img src="assets/hero-arcade-sports.jpg" alt="Arcade Sports Club" loading="lazy" width="640" height="360">
+              <div class="game-media-overlay"></div>
+              <span class="game-badge">Juego destacado · 3 en 1</span>
+              <span class="game-status soon">Próximamente</span>
+            </div>
+            <div class="game-body">
+              <div class="game-title-row">
+                <img class="game-mini-icon" src="assets/arcade-sports-club-icon.png" alt="" width="38" height="38" loading="lazy">
+                <h3>Arcade Sports Club</h3>
+              </div>
+              <p class="game-desc">Acción deportiva arcade 3D estilo anime con Smash Stars Tennis 1v1, Kick Stars Soccer 5v5, Dunk Stars Basketball 3v3, personalización 3D y tienda de monedas.</p>
+              <div class="game-tags">
+                <span class="game-tag">Deportes 3D</span>
+                <span class="game-tag">Estilo Anime</span>
+                <span class="game-tag">Android &amp; iOS</span>
+              </div>
+              <div class="game-card-foot">
+                <span class="store-badge store-badge-compact is-soon">Google Play · Muy pronto</span>
+                <span class="store-badge store-badge-compact is-soon">App Store · Pronto</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-accent="gold" data-category="retro">
+            <div class="game-media">
+              <img src="assets/game-qixart.jpg" alt="QixArt" loading="lazy" width="640" height="360">
+              <div class="game-media-overlay"></div>
+              <span class="game-badge">Arcade &amp; Arte</span>
+              <span class="game-status live">Publicado</span>
+            </div>
+            <div class="game-body">
+              <div class="game-title-row">
+                <h3>QixArt</h3>
+              </div>
+              <p class="game-desc">Reinvención moderna del clásico Qix: traza líneas, captura territorio y revela obras maestras históricas como cartas digitales holográficas para tu museo virtual.</p>
+              <div class="game-tags">
+                <span class="game-tag">Qix</span>
+                <span class="game-tag">Coleccionables</span>
+                <span class="game-tag">Museo Virtual</span>
+              </div>
+              <div class="game-card-foot">
+                <a class="store-badge store-badge-compact" href="https://play.google.com/store/search?q=QixArt+LittleRoom&amp;c=apps" target="_blank" rel="noopener noreferrer">Google Play</a>
+                <span class="store-badge store-badge-compact is-soon">App Store · Pronto</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-accent="pink" data-category="retro">
+            <div class="game-media">
+              <img src="assets/game-cherry-gals.jpg" alt="Cherry Gals: Qix Arcade Retro" loading="lazy" width="640" height="360">
+              <div class="game-media-overlay"></div>
+              <span class="game-badge">Arcade Retro</span>
+              <span class="game-status live">Publicado</span>
+            </div>
+            <div class="game-body">
+              <div class="game-title-row">
+                <h3>Cherry Gals: Qix Arcade Retro</h3>
+              </div>
+              <p class="game-desc">Estrategia arcade inspirada en Qix y Pac-Man con retos contrarreloj, power-ups dinámicos, IA variada y cartas holográficas 3D desbloqueables.</p>
+              <div class="game-tags">
+                <span class="game-tag">Retro</span>
+                <span class="game-tag">Power-Ups</span>
+                <span class="game-tag">Cartas 3D</span>
+              </div>
+              <div class="game-card-foot">
+                <a class="store-badge store-badge-compact" href="https://play.google.com/store/search?q=Cherry+Gals+Qix+Arcade+Retro+LittleRoom&amp;c=apps" target="_blank" rel="noopener noreferrer">Google Play</a>
+                <span class="store-badge store-badge-compact is-soon">App Store · Pronto</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-accent="orange" data-category="puzzle">
+            <div class="game-media">
+              <img src="assets/game-find-out-mansion.jpg" alt="Find Out Mansion" loading="lazy" width="640" height="360">
+              <div class="game-media-overlay"></div>
+              <span class="game-badge">Puzzle 3D · Escape</span>
+              <span class="game-status live">Publicado</span>
+            </div>
+            <div class="game-body">
+              <div class="game-title-row">
+                <h3>Find Out Mansion</h3>
+              </div>
+              <p class="game-desc">Aventura 3D de supervivencia y escape room. Resuelve acertijos mecánicos y lógicos, reúne objetos clave y esquiva enemigos dentro de una mansión laberíntica.</p>
+              <div class="game-tags">
+                <span class="game-tag">Escape Room</span>
+                <span class="game-tag">Puzzle 3D</span>
+                <span class="game-tag">Supervivencia</span>
+              </div>
+              <div class="game-card-foot">
+                <a class="store-badge store-badge-compact" href="https://play.google.com/store/search?q=Find+Out+Mansion+LittleRoom&amp;c=apps" target="_blank" rel="noopener noreferrer">Google Play</a>
+                <span class="store-badge store-badge-compact is-soon">App Store · Pronto</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Compliance Strip -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-kicker gold" data-i18n="trust.kicker">Transparencia y cumplimiento</span>
+            <h2 class="section-title" data-i18n="trust.title">Listo para jugadores y tiendas oficiales</h2>
+          </div>
+        </div>
+
+        <div class="trust-grid" data-reveal>
+          <a class="trust-card" href="politica-de-privacidad">
+            <h3>
+              <span data-i18n="trust.privacyTitle">Política de Privacidad</span>
+              <span aria-hidden="true">→</span>
+            </h3>
+            <p data-i18n="trust.privacyDesc">
+              Declaración clara de Google AdMob, consentimiento UMP/GDPR, ATT en iOS, compras integradas y Unity Gaming Services.
+            </p>
+            <span class="mono-chip">/privacy-policy · /politica-de-privacidad</span>
+          </a>
+
+          <a class="trust-card" href="terminos-y-condiciones">
+            <h3>
+              <span data-i18n="trust.termsTitle">Términos y Condiciones</span>
+              <span aria-hidden="true">→</span>
+            </h3>
+            <p data-i18n="trust.termsDesc">
+              Reglas sobre monedas virtuales, compras consumibles y no consumibles, restauración, reembolsos y propiedad intelectual.
+            </p>
+            <span class="mono-chip">/terms · /terminos-y-condiciones</span>
+          </a>
+
+          <a class="trust-card" href="support">
+            <h3>
+              <span data-i18n="trust.supportTitle">Centro de Soporte</span>
+              <span aria-hidden="true">→</span>
+            </h3>
+            <p data-i18n="trust.supportDesc">
+              Preguntas frecuentes sobre cómo restaurar compras en iOS y Android, eliminación de datos y contacto directo.
+            </p>
+            <span class="mono-chip">/support</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA Banner -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="contact-banner" data-reveal>
+          <div>
+            <h2 data-i18n="contact.title">¿Necesitas ayuda o quieres colaborar?</h2>
+            <p data-i18n="contact.desc">
+              Escríbenos directamente si tienes dudas con un juego, problemas con compras integradas o deseas solicitar la eliminación de tus datos.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="support" data-i18n="contact.btnSupport">Ir a Soporte y FAQ</a>
+            <a class="btn btn-secondary" href="mailto:giovanni.fabian@outlook.com" data-config-email-href data-i18n="contact.btnEmail">Enviar correo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="./">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg>
+            </span>
+            <span class="brand-text">
+              <span data-config-studio>LittleRoom</span>
+              <span class="brand-sub">Arcade Studio</span>
+            </span>
+          </a>
+          <p data-i18n="footer.about">
+            Estudio independiente de videojuegos móviles arcade para Google Play Store y Apple App Store.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.colSite">Navegación</h3>
+          <ul>
+            <li><a href="./" data-i18n="nav.home">Inicio</a></li>
+            <li><a href="#arcade-sports-club">Arcade Sports Club</a></li>
+            <li><a href="#games" data-i18n="nav.games">Juegos</a></li>
+            <li><a href="support" data-i18n="nav.support">Soporte</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.colLegal">Legal</h3>
+          <ul>
+            <li><a href="privacy-policy" data-i18n="footer.privacyEN">Privacy Policy (EN)</a></li>
+            <li><a href="politica-de-privacidad" data-i18n="footer.privacyES">Política de Privacidad (ES)</a></li>
+            <li><a href="terms" data-i18n="footer.termsEN">Terms (EN)</a></li>
+            <li><a href="terminos-y-condiciones" data-i18n="footer.termsES">Términos y Condiciones (ES)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.colVerify">Verificación y contacto</h3>
+          <ul>
+            <li><a href="mailto:giovanni.fabian@outlook.com" data-config-email>giovanni.fabian@outlook.com</a></li>
+            <li><a href="/app-ads.txt">app-ads.txt</a></li>
+            <li><a href="https://github.com/giovanniFT27/ArcadeGamesWeb" data-config-github target="_blank" rel="noopener noreferrer">GitHub · giovanniFT27</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-config-year>2026</span> <span data-config-studio>LittleRoom</span>. <span data-i18n="footer.rights">Todos los derechos reservados.</span></span>
+        <span data-i18n="footer.replaced">Sitio oficial de LittleRoom · ArcadeGamesWeb</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/site-config.js"></script>
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

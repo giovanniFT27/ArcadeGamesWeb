@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soporte / Support — LittleRoom Games</title>
+  <meta name="description" content="Centro de soporte oficial para Arcade Sports Club, QixArt, Cherry Gals y Find Out Mansion. Restaurar compras en iOS/Android, privacidad y contacto.">
+  <meta name="theme-color" content="#060812">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg>
+        </span>
+        <span class="brand-text">
+          <span data-config-studio>LittleRoom</span>
+          <span class="brand-sub">Arcade Studio</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Principal">
+        <a href="./" data-i18n="nav.home">Inicio</a>
+        <a href="./#games" data-i18n="nav.games">Juegos</a>
+        <a class="active" href="support" data-i18n="nav.support">Soporte</a>
+        <a href="politica-de-privacidad" data-i18n="nav.privacy">Privacidad</a>
+        <a href="terminos-y-condiciones" data-i18n="nav.terms">Términos</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn active" data-set-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menú móvil">
+    <a href="./" data-i18n="nav.home">Inicio</a>
+    <a href="./#games" data-i18n="nav.games">Juegos</a>
+    <a class="active" href="support" data-i18n="nav.support">Soporte</a>
+    <a href="politica-de-privacidad" data-i18n="nav.privacy">Privacidad</a>
+    <a href="terminos-y-condiciones" data-i18n="nav.terms">Términos</a>
+  </nav>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker" data-i18n="support.kicker">Support URL · App Store &amp; Google Play</span>
+        <h1 data-i18n="support.title">Centro de Soporte</h1>
+        <p data-i18n="support.desc">
+          Encuentra respuestas rápidas sobre Arcade Sports Club, QixArt, Cherry Gals y Find Out Mansion, cómo restaurar compras y cómo solicitar la eliminación de datos.
+        </p>
+        <div class="meta-row">
+          <span class="mono-chip">giovanni.fabian@outlook.com</span>
+          <a class="mono-chip" href="privacy-policy">Privacy Policy (EN)</a>
+          <a class="mono-chip" href="politica-de-privacidad">Política de Privacidad (ES)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container support-grid">
+        <!-- FAQ Column -->
+        <div>
+          <h2 class="section-title" style="font-size:1.75rem;margin-bottom:20px;" data-i18n="support.faqTitle">Preguntas frecuentes</h2>
+
+          <!-- Spanish FAQ (default visible) -->
+          <div class="faq-list" data-lang-block="es">
+            <details class="faq-item" open>
+              <summary>
+                <span>¿Cómo restauro mis compras (Versión Sin Anuncios) en iOS o Android?</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <p>La compra no consumible <strong>Versión Sin Anuncios</strong> (<code>remove_ads</code>) queda vinculada de forma permanente a tu Apple ID o cuenta de Google Play:</p>
+                <ol>
+                  <li>Asegúrate de haber iniciado sesión con la <strong>misma cuenta</strong> con la que realizaste la compra original.</li>
+                  <li>Abre <strong>Arcade Sports Club</strong> con conexión a internet: la app verifica y restaura automáticamente el beneficio al iniciar.</li>
+                  <li>Si no se aplica de inmediato, entra a la <strong>Tienda</strong> dentro del juego y pulsa el botón <strong>Restaurar Compras / Restore Purchases</strong>.</li>
+                  <li>Los paquetes de monedas consumibles (<code>coins_100</code>, <code>coins_500</code>, <code>coins_1500</code>) se acreditan una sola vez y no se restauran tras ser consumidos o desinstalar si no están sincronizados.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Compré monedas o remove_ads y no aparecen en el juego</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <p>A veces Google Play o App Store tardan unos minutos en confirmar la transacción. Cierra por completo la app, verifica tu conexión y vuelve a abrirla.</p>
+                <p>Si el cargo aparece completado y el artículo sigue sin acreditarse, escríbenos a <a href="mailto:giovanni.fabian@outlook.com" data-config-email>giovanni.fabian@outlook.com</a> indicando el juego, plataforma (iOS o Android) y el <strong>ID de pedido/recibo</strong> (no envíes datos de tarjeta).</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>¿Cómo solicito un reembolso?</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <p>Todos los cobros son procesados exclusivamente por <strong>Apple App Store</strong> o <strong>Google Play Store</strong>; nosotros no gestionamos pagos ni podemos emitir reembolsos directos:</p>
+                <ul>
+                  <li><strong>iOS (Apple):</strong> <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a></li>
+                  <li><strong>Android (Google Play):</strong> Desde tu perfil de Google Play → <em>Pagos y suscripciones</em> → <em>Presupuesto e historial</em>.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>¿Cómo puedo eliminar los anuncios definitivamente?</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <p>En <strong>Arcade Sports Club</strong>, los banners de Google AdMob se muestran de forma discreta solo cada cierto número de partidos finalizados (nunca durante el juego activo). Puedes desactivarlos permanentemente mediante la compra única <strong>Versión Sin Anuncios</strong> (<code>remove_ads</code>) en la tienda del juego.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>¿Cómo gestiono mi privacidad publicitaria (ATT en iOS / AAID / GDPR)?</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <ul>
+                  <li><strong>iOS:</strong> Ve a <em>Ajustes → Privacidad y seguridad → Rastreo</em> para activar o desactivar el permiso de seguimiento (App Tracking Transparency).</li>
+                  <li><strong>Android:</strong> Ve a <em>Ajustes → Google → Anuncios</em> para restablecer o eliminar tu ID de publicidad (AAID).</li>
+                  <li><strong>EEE / Reino Unido (GDPR):</strong> Al iniciar la app puedes revisar o cambiar tus preferencias de consentimiento UMP desde el aviso de privacidad.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>¿Cómo solicito la eliminación de mis datos?</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <p>Envía un correo a <a href="mailto:giovanni.fabian@outlook.com" data-config-email>giovanni.fabian@outlook.com</a> con el asunto <strong>"Solicitud de eliminación de datos"</strong>, indicando el nombre del juego, plataforma y (si dispones de él) tu Player ID de Unity Gaming Services. Procesamos la eliminación de datos almacenados en Cloud Save en un máximo de 30 días. Para borrar datos locales, desinstala la app o borra su almacenamiento en el dispositivo.</p>
+              </div>
+            </details>
+          </div>
+
+          <!-- English FAQ -->
+          <div class="faq-list" data-lang-block="en" hidden>
+            <details class="faq-item" open>
+              <summary>
+                <span>How do I restore my purchases (Remove Ads) on iOS or Android?</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <p>The non-consumable <strong>Remove Ads</strong> upgrade (<code>remove_ads</code>) is permanently tied to your Apple ID or Google Play account:</p>
+                <ol>
+                  <li>Make sure you are signed in with the <strong>same account</strong> used for the original purchase.</li>
+                  <li>Open <strong>Arcade Sports Club</strong> while online: the app automatically checks and restores your entitlement on startup.</li>
+                  <li>If needed, open the in-game <strong>Store</strong> and tap <strong>Restore Purchases</strong>.</li>
+                  <li>Consumable coin packs (<code>coins_100</code>, <code>coins_500</code>, <code>coins_1500</code>) are granted once per purchase and cannot be restored after being consumed.</li>
+                </ol>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>I bought coins or Remove Ads, but they didn't appear</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <p>Google Play or the App Store can occasionally take a few minutes to confirm a transaction. Force-close the app, confirm your internet connection, and relaunch.</p>
+                <p>If the charge is finalized and still missing, email <a href="mailto:giovanni.fabian@outlook.com" data-config-email>giovanni.fabian@outlook.com</a> with the game title, platform (iOS or Android), and your <strong>receipt/order ID</strong> (never send payment card numbers).</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How do I request a refund?</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <p>All payments are processed exclusively by <strong>Apple App Store</strong> or <strong>Google Play Store</strong>. We do not collect card details or issue direct refunds:</p>
+                <ul>
+                  <li><strong>iOS (Apple):</strong> <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a></li>
+                  <li><strong>Android (Google Play):</strong> Open Google Play → Profile → <em>Payments &amp; subscriptions</em> → <em>Budget &amp; history</em>.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How can I remove ads permanently?</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <p>In <strong>Arcade Sports Club</strong>, Google AdMob banners appear unobtrusively only between completed matches (never during active gameplay). You can disable them forever via the one-time <strong>Remove Ads</strong> (<code>remove_ads</code>) purchase in the in-game store.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How do I manage ad privacy (iOS ATT / Android AAID / GDPR)?</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <ul>
+                  <li><strong>iOS:</strong> Go to <em>Settings → Privacy &amp; Security → Tracking</em> to manage App Tracking Transparency permissions.</li>
+                  <li><strong>Android:</strong> Go to <em>Settings → Google → Ads</em> to reset or delete your advertising ID (AAID).</li>
+                  <li><strong>EEA / UK (GDPR):</strong> Use the in-app UMP consent dialog to review or change your ad consent preferences.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How do I request deletion of my data?</span>
+                <span class="faq-chevron" aria-hidden="true">▾</span>
+              </summary>
+              <div class="faq-answer">
+                <p>Email <a href="mailto:giovanni.fabian@outlook.com" data-config-email>giovanni.fabian@outlook.com</a> with the subject <strong>"Data Deletion Request"</strong>, including the game title, platform, and (if available) your Unity Gaming Services Player ID. Cloud Save records are deleted within 30 days. Local device data is removed by uninstalling the app or clearing app storage.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <!-- Contact Form Column (Netlify Forms + mailto fallback) -->
+        <aside class="support-card">
+          <h2 data-i18n="support.formTitle">Contáctanos</h2>
+          <p style="color:var(--text-muted);font-size:0.92rem;margin:0 0 20px;" data-i18n="support.formDesc">
+            Respondemos habitualmente en un plazo de 24 a 48 horas hábiles. Para dudas de compras, indica la plataforma (iOS o Android) y el juego.
+          </p>
+
+          <form id="support-form" name="support" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="support">
+            <p class="sr-only">
+              <label>No llenar si eres humano: <input name="bot-field"></label>
+            </p>
+
+            <div class="form-group">
+              <label for="f-name" data-i18n="support.lblName">Nombre o alias</label>
+              <input class="form-control" id="f-name" name="name" type="text" required data-i18n-placeholder="support.phName" placeholder="Tu nombre">
+            </div>
+
+            <div class="form-group">
+              <label for="f-email" data-i18n="support.lblEmail">Correo electrónico</label>
+              <input class="form-control" id="f-email" name="email" type="email" required data-i18n-placeholder="support.phEmail" placeholder="tu@correo.com">
+            </div>
+
+            <div class="form-group">
+              <label for="f-game" data-i18n="support.lblGame">Juego</label>
+              <select class="form-control" id="f-game" name="game">
+                <option value="Arcade Sports Club">Arcade Sports Club (com.Arcade.SportsGames)</option>
+                <option value="QixArt">QixArt</option>
+                <option value="Cherry Gals: Qix Arcade Retro">Cherry Gals: Qix Arcade Retro</option>
+                <option value="Find Out Mansion">Find Out Mansion</option>
+                <option value="Other / General">Otro / General</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="f-topic" data-i18n="support.lblTopic">Asunto</label>
+              <select class="form-control" id="f-topic" name="topic">
+                <option value="Technical support / Bug" data-i18n="support.topicGeneral">Soporte técnico / Bug</option>
+                <option value="Purchases / Restore purchases" data-i18n="support.topicPurchases">Compras / Restaurar compras</option>
+                <option value="Privacy / Data deletion" data-i18n="support.topicPrivacy">Privacidad / Eliminación de datos</option>
+                <option value="Feedback or collaboration" data-i18n="support.topicFeedback">Sugerencia o colaboración</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="f-msg" data-i18n="support.lblMsg">Mensaje</label>
+              <textarea class="form-control" id="f-msg" name="message" required data-i18n-placeholder="support.phMsg" placeholder="Cuéntanos cómo podemos ayudarte (modelo de dispositivo, versión del sistema, ID de recibo si aplica)..."></textarea>
+            </div>
+
+            <button class="btn btn-primary" type="submit" style="width:100%;" data-i18n="support.btnSend">Enviar mensaje</button>
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            <p class="form-note" data-i18n="support.formNote">
+              Al enviar un mensaje por Netlify Forms o correo directo, solo usamos tus datos para responder a tu solicitud.
+            </p>
+          </form>
+
+          <div class="direct-email-box">
+            <code data-config-email>giovanni.fabian@outlook.com</code>
+            <button type="button" class="btn btn-secondary btn-sm" data-copy-email data-i18n="support.btnCopy">Copiar correo</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;border:0;">
+        <span>© <span data-config-year>2026</span> <span data-config-studio>LittleRoom</span>. <a href="privacy-policy">Privacy Policy</a> · <a href="politica-de-privacidad">Política de Privacidad</a> · <a href="terms">Terms</a> · <a href="/app-ads.txt">app-ads.txt</a></span>
+        <a href="./">← <span data-i18n="nav.home">Inicio</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/site-config.js"></script>
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

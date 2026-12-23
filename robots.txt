@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Allow: /app-ads.txt
+
+User-agent: Google-adstxt
+Allow: /app-ads.txt
