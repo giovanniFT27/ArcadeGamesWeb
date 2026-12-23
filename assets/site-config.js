@@ -94,30 +94,6 @@ window.SITE_CONFIG = {
       }
     },
     {
-      id: "cherry-gals",
-      title: "Cherry Gals: Qix Arcade Retro",
-      category: "retro",
-      accent: "pink",
-      status: "live",
-      featured: false,
-      image: "assets/game-cherry-gals.jpg",
-      packageId: "com.VaganiStudio.CherryGals",
-      playStoreUrl: "https://play.google.com/store/apps/details?id=com.VaganiStudio.CherryGals",
-      appStoreUrl: "",
-      badge: {
-        es: "Arcade Retro",
-        en: "Retro Arcade"
-      },
-      summary: {
-        es: "Estrategia arcade inspirada en Qix y Pac-Man con retos contrarreloj, power-ups dinámicos, IA variada y cartas holográficas 3D desbloqueables.",
-        en: "Retro arcade strategy inspired by Qix and Pac-Man with timed challenges, dynamic power-ups, varied enemy AI, and unlockable 3D holographic cards."
-      },
-      tags: {
-        es: ["Retro", "Power-Ups", "Cartas 3D"],
-        en: ["Retro", "Power-Ups", "3D Cards"]
-      }
-    },
-    {
       id: "find-out-mansion",
       title: "Find Out Mansion",
       category: "puzzle",

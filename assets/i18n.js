@@ -87,7 +87,7 @@ window.I18N = {
 
     "support.kicker": "Support URL · App Store & Google Play",
     "support.title": "Centro de Soporte",
-    "support.desc": "Encuentra respuestas rápidas sobre Arcade Sports Club, QixArt, Cherry Gals y Find Out Mansion, cómo restaurar compras y cómo solicitar la eliminación de datos.",
+    "support.desc": "Encuentra respuestas rápidas sobre Arcade Sports Club, QixArt y Find Out Mansion, cómo restaurar compras y cómo solicitar la eliminación de datos.",
     "support.faqTitle": "Preguntas frecuentes",
     "support.formTitle": "Contáctanos",
     "support.formDesc": "Respondemos habitualmente en un plazo de 24 a 48 horas hábiles. Para dudas de compras, indica la plataforma (iOS o Android) y el juego.",
@@ -191,7 +191,7 @@ window.I18N = {
 
     "support.kicker": "Support URL · App Store & Google Play",
     "support.title": "Support Center",
-    "support.desc": "Find quick answers for Arcade Sports Club, QixArt, Cherry Gals, and Find Out Mansion, including how to restore purchases and request data deletion.",
+    "support.desc": "Find quick answers for Arcade Sports Club, QixArt, and Find Out Mansion, including how to restore purchases and request data deletion.",
     "support.faqTitle": "Frequently Asked Questions",
     "support.formTitle": "Contact Us",
     "support.formDesc": "We typically reply within 24–48 business hours. For purchase issues, please mention your platform (iOS or Android) and game title.",
